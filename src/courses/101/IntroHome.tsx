@@ -1,27 +1,25 @@
-import { Component } from 'react'
-import type { Lesson } from '../../config/ConfigTypes'
+import { useMemo, useState } from 'react'
 import Markdown from 'react-markdown'
 import remarkGfm from 'remark-gfm'
+import type { Lesson } from '../../config/ConfigTypes'
+import { defaultConfig } from '../../config/DefaultConfig'
 
 type Props = {
   lessons: Lesson[]
 }
 
-type State = {}
+export default function IntroHome(props: Props) {
+  const [lesson, setLesson] = useState("");
 
-export default class IntroHome extends Component<Props, State> {
-  state = { lesson: '' }
+  useMemo(() => {
+    fetch(`/lessons/${defaultConfig.lessons[0].path}`).then((response) => response.text()).then((text) => {
+      setLesson(text);
+    });
+  }, []);
 
-
-  componentWillMount() {
-    fetch(`/lessons/${this.props.lessons[0].path}`).then((response) => response.text()).then((text) => {
-      this.setState({ lesson: text })
-    })
-  }
-
-  render() {
-    return (
-      <Markdown remarkPlugins={[remarkGfm]}>{this.state.lesson}</Markdown>
-    )
-  }
+  return (
+    <>
+      <Markdown remarkPlugins={[remarkGfm]}>{lesson}</Markdown>
+    </>
+  )
 }

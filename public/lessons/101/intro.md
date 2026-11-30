@@ -3,6 +3,7 @@
 I’m Koko, your course instructor! I went to University of Washington to get my Bachelor’s in Computer Science. I worked in the software engineering industry at Amazon for around four and a half years. I started in the Amazon's Choice team, and eventually was contributing to features on the Amazon search page. Now I'm working on a restaurant discovery app. Some of my main hobbies are ice skating and karaoke!
 
 ## What will we cover?
+<html>
 <table>
   <tr>
     <td>
@@ -31,6 +32,7 @@ I’m Koko, your course instructor! I went to University of Washington to get my
     </td>
   </tr>
 </table>
+</html>
 
 ## Why learn programming in the age of AI?
 - It helps build up problem solving skills
