@@ -13,12 +13,13 @@
 	},
 	"dependencies": {
 		"@react-router/dev": "^8.5.1",
+		"isbot": "^5",
 		"react": "^19.3.1",
 		"react-dom": "^19.3.1",
 		"react-markdown": "^10.1.0",
 		"react-router": "^8.5.1",
-		"remark-gfm": "^4.0.1",
-		"isbot": "^5"
+		"rehype-raw": "^7.0.0",
+		"remark-gfm": "^4.0.1"
 	},
 	"devDependencies": {
 		"@cloudflare/vite-plugin": "^1.67.0",

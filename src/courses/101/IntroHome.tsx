@@ -3,6 +3,7 @@ import Markdown from 'react-markdown'
 import remarkGfm from 'remark-gfm'
 import type { Lesson } from '../../config/ConfigTypes'
 import { defaultConfig } from '../../config/DefaultConfig'
+import rehypeRaw from 'rehype-raw'
 
 type Props = {
   lessons: Lesson[]
@@ -19,7 +20,9 @@ export default function IntroHome(props: Props) {
 
   return (
     <>
-      <Markdown remarkPlugins={[remarkGfm]}>{lesson}</Markdown>
+      <main>
+        <Markdown remarkPlugins={[remarkGfm]} rehypePlugins={[rehypeRaw]}>{lesson}</Markdown>
+      </main>
     </>
   )
 }

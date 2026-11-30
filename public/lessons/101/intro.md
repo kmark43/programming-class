@@ -7,27 +7,47 @@ I’m Koko, your course instructor! I went to University of Washington to get my
 <table>
   <tr>
     <td>
+
 - Hello world!
+
 - Primitive variables
+
 - Commenting your code
+
 - Functions
+
 - Formatting strings
+
 - If statements
+
 - While loops
+
 - For loops
+
 - String manipulation
+
 - Try, catch, exceptions
+
 - Guess the number mini project!
     </td>
     <td>
+
 - Reading/writing to or from files
+
 - Lists
+
 - List Comprehensions
+
 - Tuples
+
 - Creating sets and dictionaries, how they are used
+
 - Making a spell checker
+
 - Intro to Object Oriented Programming
+
 - Mini project w/ objects
+
 - A small competition for members of the class
     </td>
   </tr>
