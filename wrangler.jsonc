@@ -12,7 +12,7 @@
 		"not_found_handling": "404-page"
 	},
 	"observability": {
-		"enabled": false
+		"enabled": true
 	},
 	"upload_source_maps": true,
 	"workers_dev": false,
