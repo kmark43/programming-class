@@ -1,6 +1,7 @@
 // file vite-plugin-close.ts
 
 export default function ClosePlugin() {
+    let counter = 0;
     return {
         name: 'ClosePlugin', // required, will show up in warnings and errors
 
@@ -17,8 +18,9 @@ export default function ClosePlugin() {
 
         // use this to catch the end of a build without errors
         closeBundle(id) {
-            console.log('Bundle closed')
-            process.exit(0)
+            counter++;
+            console.log('Bundle closed - ' + id + ', ' + counter)
+            // process.exit(0)
         },
     }
 }
